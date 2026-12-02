@@ -46,7 +46,7 @@ function applyText(){
  document.querySelectorAll('[data-cover-image]').forEach(e=>{if(settings.coverImage)e.src=settings.coverImage});
 }
 function addSettingsButton(){
- document.querySelectorAll('.nav').forEach(nav=>{if(nav.querySelector('[data-settings-link]'))return;const a=document.createElement('a');a.href='settings.html';a.dataset.settingsLink='';a.className='settings-link';a.textContent='⚙ الإعدادات';nav.appendChild(a)});
+ 
 }
 function renderServices(){
  document.querySelectorAll('[data-services-grid]').forEach(grid=>{grid.innerHTML=(settings.services||[]).map((s,i)=>`<article class="service-card ${i<2?'featured':''}"><span class="service-no">${String(i+1).padStart(2,'0')}</span><h3>${esc(s.title)}</h3><p>${esc(s.description)}</p></article>`).join('')});
