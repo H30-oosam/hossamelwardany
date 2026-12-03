@@ -1,9 +1,8 @@
 {
   "redirects": [
-    {
-      "source": "/(.*)",
-      "destination": "https://hossam-site.vercel.app/$1",
-      "permanent": true
-    }
+    { "source": "/index.html", "destination": "https://hossam-site.vercel.app/", "permanent": true },
+    { "source": "/article.html", "destination": "https://hossam-site.vercel.app/articles", "permanent": true },
+    { "source": "/(.*)\\.html", "destination": "https://hossam-site.vercel.app/$1", "permanent": true },
+    { "source": "/(.*)", "destination": "https://hossam-site.vercel.app/$1", "permanent": true }
   ]
 }
